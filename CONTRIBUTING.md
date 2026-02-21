@@ -10,7 +10,26 @@ Nest is a full-stack web application built using:
 - **Frontend**: TypeScript, Next.js, React, Tailwind CSS
 - **Search**: Algolia
 
-The project uses a **containerized approach** for both development and production environments. Docker is required to run Nest locally.
+The project uses a **containerized approach** for both development and production environments. 
+
+Docker is required to run Nest locally.
+
+## Onboarding for New Contributors
+
+To help new contributors get started with OWASP Nest, the following resources are available:
+
+### Project Health Dashboard
+
+The Project Health Dashboard provides an overview of the project's status, open issues, and progress tracking. It helps contributors understand current priorities and overall project health.
+
+> The official dashboard link will be added once confirmed by the maintainers.
+
+### Mentorship Portal
+
+The Mentorship Portal connects contributors with project mentors and provides guidance, especially during programs such as Google Summer of Code (GSoC).
+
+> The official mentorship portal link will be added once confirmed by the maintainers.
+
 
 ## Prerequisites
 
